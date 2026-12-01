@@ -1,8 +1,8 @@
-# Django Learning repository 
+# Django Learning repository :-
 
 This repository is for learning and practicing Django by building things.
 
-## 🚀 Current Progress
+## 🚀 Current Progress:-
 
 * [x] Django project setup
 * [ ] Create Django apps
